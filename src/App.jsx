@@ -1,14 +1,16 @@
-// import Demo from './components/Demo'
-import Lifecycle from './components/Lifecycle'
+import Navbar from './components/Navbar'
+import Cycles from './pages/Cyles'
+import {Routes, Route} from 'react-router-dom'
+import Home from './components/Home'
 
 const App = ()=>{
   return(
     <div>
-      <h1>Under standing Lifecycle Methods</h1>
-      {/* using the class based component */}
-      <Lifecycle />
-      {/* using the functional component */}
-      {/* <Demo /> */}
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/cycles" element={<Cycles />} />
+      </Routes>
     </div>
   )
 }
